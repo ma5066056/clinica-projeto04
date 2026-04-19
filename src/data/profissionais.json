@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nome": "Dr. João Silva",
+    "especialidade": "Cardiologia",
+    "disponivel": true
+  },
+  {
+    "id": 2,
+    "nome": "Dra. Maria Souza",
+    "especialidade": "Nutrição",
+    "disponivel": true
+  }
+]
